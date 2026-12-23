@@ -32,21 +32,21 @@
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href="icons/apple-touch-icon.png"
+      href="imgs/icons/apple-touch-icon.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href="icons/favicon-32x32.png"
+      href="imgs/icons/favicon-32x32.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="16x16"
-      href="icons/favicon-16x16.png"
+      href="imgs/icons/favicon-16x16.png"
     />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" href="imgs/icons/favicon.ico" sizes="any" />
     <script
       src="https://code.jquery.com/jquery-3.3.1.min.js"
       type="text/javascript"
@@ -83,13 +83,17 @@
 
           <div class="next-text-box">
             <h2>NEXT MILF</h2>
-            <p>JANUARY 8TH, 2026</p>
+            <p>JANUARY 14TH, 2027</p>
             <h2>SUBMISSIONS</h2>
-            <p>CLOSE NOVEMBER 28TH</p>
+            <p>NOW CLOSED</p>
           </div>
         </div>
         <div class="logo-box">
-          <img class="milf-logo" src="imgs\2025\milf_2025_logo.webp" />
+          <img
+            class="milf-logo"
+            src="imgs/2027/milf-logo.webp"
+            alt="MILF Fest"
+          />
         </div>
         <div class="cta-btn ticket-button">
           <btn class="btn btn--barbie buynow">
@@ -100,19 +104,33 @@
         <nav class="main-nav">
           <ul class="links">
             <li class="link"><a href="#about">about</a></li>
-
+            <li class="link"><a href="#club-kino">club kino</a></li>
             <li class="link"><a href="#gallery">gallery</a></li>
-
+            <li class="link"><a href="#partners">partners</a></li>
             <li class="link"><a href="#cta">contact</a></li>
-            <li class="link">
-              <a href="https://filmfreeway.com/milffest" target="_blank"
-                >film freeway</a
-              >
-            </li>
           </ul>
         </nav>
       </div>
     </section>
+
+    <section class="club-kino" id="club-kino">
+      <div class="club-kino-inner">
+        <div class="club-kino-copy">
+          <p class="subheading">New this year</p>
+          <h2 class="secondary-header">Club Kino</h2>
+          <p>
+            A filmmaking challenge for young Québécois filmmakers. Five selected
+            films screen at Cabaret Lion d'Or on January 14.
+          </p>
+        </div>
+        <img
+          class="club-kino-logo"
+          src="imgs/2027/club-kino-logo.webp"
+          alt="Club Kino"
+        />
+      </div>
+    </section>
+
     <!-- <div class="go-to-top" id="goBack">
       <a href="#">
         <svg
@@ -150,8 +168,11 @@
               <br /><br />
               In the past three years, we've received over 2000 submissions from
               all of the world. This year, we selected the top 20 short films
-              for the festival. <br /><br />On January 8th, come see our
-              selection at Cabaret Lion d'Or. Tickets available here.
+              for the festival. <br /><br />On January 14th, come see our
+              selection at Cabaret Lion d'Or.
+              <a class="about-ticket-link" href="/tickets" target="_blank"
+                >Tickets available here.</a
+              >
             </p>
           </div>
         </div>
@@ -671,7 +692,7 @@
         ></path>
       </svg>
     </div>
-    <section class="cta">
+    <section class="cta" id="cta">
       <div class="form-container">
         <form name="contact" netlify>
           <h1>Contact Us</h1>
@@ -694,6 +715,49 @@
             <input type="submit" value="Send Message" />
           </div>
         </form>
+      </div>
+    </section>
+    <section class="partners" id="partners">
+      <div class="container">
+        <h2 class="secondary-header">Partners</h2>
+        <ul class="partner-grid">
+          <li class="partner-logo">
+            <img src="imgs/partners/cine-quartier.svg" alt="Ciné-Quartier" />
+          </li>
+          <li class="partner-logo">
+            <img
+              src="imgs/partners/pleins-ecrans.webp"
+              alt="Plein(s) Écran(s)"
+            />
+          </li>
+          <li class="partner-logo">
+            <img
+              src="imgs/partners/courts-dun-soir.webp"
+              alt="Courts d'un soir"
+            />
+          </li>
+          <li class="partner-logo">
+            <img src="imgs/partners/h264.webp" alt="H264" />
+          </li>
+          <li class="partner-logo">
+            <img src="imgs/partners/eros.webp" alt="Eros" />
+          </li>
+          <li class="partner-logo">
+            <img src="imgs/partners/cafe-bloc.webp" alt="Café Bloc" />
+          </li>
+          <li class="partner-logo">
+            <img src="imgs/partners/agec.webp" alt="AGEC UQAM" />
+          </li>
+          <li class="partner-logo partner-logo--tile">
+            <img src="imgs/partners/cinema-cinema.webp" alt="Cinéma Cinéma" />
+          </li>
+          <li class="partner-logo partner-logo--tile">
+            <img src="imgs/partners/pacini.webp" alt="Pacini" />
+          </li>
+          <li class="partner-logo partner-logo--tile">
+            <img src="imgs/partners/sla.webp" alt="SLA Location" />
+          </li>
+        </ul>
       </div>
     </section>
     <script src="js/script.js"></script>

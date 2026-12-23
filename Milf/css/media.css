@@ -49,6 +49,30 @@
     flex-direction: column;
   }
 
+  .club-kino-inner {
+    grid-template-columns: 1fr !important;
+    gap: 3.2rem !important;
+  }
+
+  .club-kino-logo {
+    order: -1;
+    width: min(52rem, 100%) !important;
+    margin: 0 auto;
+  }
+
+  .club-kino-copy .secondary-header,
+  .club-kino-copy p {
+    text-align: center !important;
+  }
+
+  .club-kino-copy .subheading {
+    text-align: center;
+  }
+
+  .partner-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
   .link,
   .next-text-box {
     text-align: center !important;
@@ -159,6 +183,24 @@
   }
   .cta-image {
     padding: 10rem !important;
+  }
+
+  .partner-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .partner-logo {
+    min-height: 22rem !important;
+    padding: 2rem !important;
+  }
+
+  .partner-logo img,
+  .partner-logo img[alt="Ciné-Quartier"] {
+    max-height: 18rem !important;
+  }
+
+  .milf-logo {
+    width: 28rem !important;
   }
 }
 @media (max-width: 40em) {
